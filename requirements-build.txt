@@ -1,0 +1,4 @@
+# Only for building the Windows download (build/build.py) and checking the code.
+-r requirements.txt
+pyinstaller>=6.0
+pyflakes>=3.0

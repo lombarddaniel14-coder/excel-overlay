@@ -1,0 +1,16 @@
+# personal notes (the app's own data lives in %LOCALAPPDATA%\ExcelOverlay, never here)
+STATUS.md
+HANDOFF.md
+*.log
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# build output goes to %USERPROFILE%\.excel-overlay-build; never commit an exe or a zip
+dist/
+*.exe
+*.zip
+*.spec
+# scratch from the media scripts
+docs/media/_frames/

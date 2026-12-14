@@ -1,0 +1,18 @@
+name: An idea
+description: A kind of Excel question it should handle, or a better way to do something it already does.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should it do?
+      description: Describe the question or the moment, and what you'd want to see come back.
+      placeholder: |
+        Questions about Power Query steps: give me the clicks in order, like it does for PivotTables.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: When would you use it?
+      description: One real example is more useful than a list.

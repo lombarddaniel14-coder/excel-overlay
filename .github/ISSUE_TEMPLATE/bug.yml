@@ -1,0 +1,55 @@
+name: Something went wrong
+description: It crashed, read a sheet wrong, or gave a wrong answer.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please leave out anything personal, and never paste your API key.
+        If you attach a screenshot, crop it to the Excel part.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what it did instead.
+      placeholder: |
+        I pasted one screenshot with a SUMIF question. The card said the formula goes in E12, but the question asks for E11.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Run "Excel Overlay.exe --version" (or python app/overlay.py --version), or give the release you downloaded.
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Model (shown in the Excel tab's footer)
+      options:
+        - Opus 5.5 (default)
+        - Sonnet 5.5
+        - Haiku 5.5
+        - Fable 5.2
+        - Not about an answer
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How you run it
+      options:
+        - The download (Excel Overlay.exe)
+        - From source (python app/overlay.py)
+    validations:
+      required: true

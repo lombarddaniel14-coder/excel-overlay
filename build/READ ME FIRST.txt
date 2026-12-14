@@ -1,0 +1,64 @@
+EXCEL OVERLAY - READ ME FIRST
+(Windows 10 or 11)
+
+WHAT IT IS
+- A small window that stays on top of everything else.
+- Paste screenshots of Excel questions and it answers each one with:
+  - the formula (with a Copy formula button) and the cell it goes in, when visible
+  - menu steps for things like PivotTables, charts and conditional formatting
+  - the option letter for multiple choice
+  - a short explanation and what it read from the sheet
+- Ask tab: type any question, or press "Ask with screen" to include a screenshot of your screen.
+
+SETUP (ONE TIME)
+1. Unzip the whole folder somewhere permanent, like Documents. Keep every file together:
+   the .exe needs the _internal folder next to it.
+2. Double-click "Excel Overlay.exe".
+3. If Windows says "Windows protected your PC", click "More info", then "Run anyway".
+   (This shows because the app is not code-signed.)
+4. The first time, it asks for an Anthropic API key (it starts with sk-ant-):
+   - Make one at console.anthropic.com: add a few dollars of credit under Billing,
+     then create a key under API Keys.
+   - It is saved on this PC only, encrypted for your Windows account.
+   - To change it later: right-click the tray icon > Set API key.
+   - To remove it: right-click the tray icon > Forget saved API key.
+5. Optional shortcut: right-click the .exe > Show more options > Send to > Desktop (create shortcut).
+
+USING IT
+- Press Win+Shift+S and snip the question (and the worksheet too, if it is separate).
+- Press Ctrl+V on the Excel tab. Up to 8 screenshots.
+- They are read together in one request, so a question in one and the sheet in another works.
+- Other ways to add images: drop image files on the window, click Add files,
+  or click Capture (grabs the whole primary screen).
+- Optional: type a context line, like "Excel 2016 on Windows". It changes the answer
+  (for example VLOOKUP instead of XLOOKUP).
+- Press Analyze (or Enter).
+- Click a thumbnail to see that screenshot large next to the answers.
+
+KEYS AND TRAY ICON
+- Ctrl+Alt+Space: show or hide it from anywhere.
+- Esc: hide it.
+- Tray icon (bottom right, may be under the ^ arrow): Show/hide, Excel, Set API key, Quit.
+- If the hotkey does not work, use the tray icon.
+
+CHANGING THE MODEL
+- Click the model name in the Excel tab footer.
+- Opus 5.5 is the default. Sonnet 5.5 is faster and cheaper. Haiku 5.5 is cheapest.
+
+GOOD TO KNOW
+- Cost: every request is billed to the account the API key belongs to. One Analyze cost
+  about 2 to 4 cents on the default model in testing. Full-screen captures cost more.
+- It only reads what is in the picture. If column letters or row numbers are cut off,
+  or the image is blurry, it says "Needs a clearer image" instead of guessing.
+- Always paste the formula into Excel and check the result.
+- Using it for a class or at work? Check that AI help is allowed there.
+- Privacy: screenshots stay in memory and are only sent to Anthropic's API to get the
+  answer. Nothing is saved to disk except a small settings file (model and context line)
+  and your encrypted API key, both in %LOCALAPPDATA%\ExcelOverlay.
+
+TO REMOVE IT
+- Tray icon > Forget saved API key, then Quit.
+- Delete this folder and %LOCALAPPDATA%\ExcelOverlay.
+
+Source code, updates and help: https://github.com/lombarddaniel14-coder/excel-overlay
+Unofficial: not made by or affiliated with Anthropic or Microsoft.
