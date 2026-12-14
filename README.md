@@ -19,9 +19,9 @@ It runs on your own Anthropic API key.
 
 </div>
 
-<a href="docs/media/promo.mp4"><img src="docs/media/promo.gif" width="100%" alt="30-second promo: a question in a spreadsheet is snipped, pasted into Excel Overlay, and the SUMIF formula it returns is pasted into cell E11"></a>
+https://github.com/user-attachments/assets/6188ac8f-ffd4-48e5-8349-4552a8ed568a
 
-<div align="center"><sub>The 30-second tour. <a href="docs/media/promo.mp4">Watch it as a video</a>.</sub></div>
+<div align="center"><sub>No player (in the GitHub app, say)? <a href="docs/media/promo.gif">Watch it as a GIF</a>.</sub></div>
 
 > [!NOTE]
 > **Unofficial.** An independent open-source project, not made by or affiliated with Anthropic or Microsoft. Claude is a trademark of Anthropic, PBC. Excel is a trademark of Microsoft Corporation.
